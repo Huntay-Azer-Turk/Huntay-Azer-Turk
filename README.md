@@ -1,9 +1,11 @@
 # Huntay AzerTürk
 
-**Software architect and fractional CTO** · AI agents · cloud & DevOps · IoT platforms · security
-Istanbul, Türkiye (GMT+3) · working remotely in English and Turkish
+**Software Architect** · AI transformation · software architecture
+Istanbul, Türkiye · Turkish and English
 
-I help startups and SMEs ship reliable software faster: AI agents that do real work, cloud architecture that cuts cost, and security reviews before launch.
+I help companies speed up the slow, manual work that costs them the most: data typed in by hand, customers answered late, quotes and reports that take days. We start with one process, put a small AI solution live and measure it before and after. The existing software stays.
+
+In similar companies, processes improved by 30–60% with AI, cloud and infrastructure changes.
 
 [Website](https://huntayazerturk.com/?utm_source=github&utm_medium=profile) ·
 [Packages & prices](https://huntayazerturk.com/packages?utm_source=github&utm_medium=profile) ·
@@ -11,33 +13,32 @@ I help startups and SMEs ship reliable software faster: AI agents that do real w
 [LinkedIn](https://www.linkedin.com/in/huntay/) ·
 [Medium](https://medium.com/@Huntay.AzerTurk)
 
-## Selected results
+## What I do
 
-| Project | Result |
-| --- | --- |
-| Agentic AI support (LangChain, LangGraph, RAG) | 100,000-user load handled by 3 engineers |
-| Multi-platform IoT cloud for fire safety | 10,000+ devices and 100,000+ users on one platform, 8 device types |
-| Hexagonal modernization | 60+ service cloud platform runs as 3 lightweight Windows services, same business logic |
-| Legacy monoliths to event-driven microservices on GCP | ~75% lower infrastructure cost |
-| Bare-metal lab instrument software | 4x throughput on a single-core Celeron with 1 GB RAM |
+**AI transformation**
 
-More case studies: [huntayazerturk.com/#cases](https://huntayazerturk.com/?utm_source=github&utm_medium=profile#cases)
+- AI Opportunity Scan: which processes gain the most from AI
+- First Process Pilot: one process live with AI, measured before and after
+- Production Rollout: connected to your systems and rolled out to your teams
 
-## Work with me
+**Software architecture**
 
-- **Technical Check-up** — 90-minute deep dive + written roadmap
-- **Security Quick Scan** — OWASP Top 10 test of one web app or API
-- **Architecture & Cloud Cost Review**
-- **AI Agent Pilot** — a live agent on one channel, connected to your documents
-- **Fractional CTO** — monthly technical leadership
+- Architecture & Cloud Cost Review
+- Legacy System Renewal Plan
+- Part-Time Software Architect (part-time CTO)
 
-Fixed prices and scope: [huntayazerturk.com/packages](https://huntayazerturk.com/packages?utm_source=github&utm_medium=profile)
+Scope and prices: [huntayazerturk.com/packages](https://huntayazerturk.com/packages?utm_source=github&utm_medium=profile)
 
-## Ask an AI assistant about my services
+## Ask my assistant
 
-- **ChatGPT:** [open the Huntay AzerTürk app](https://chatgpt.com/plugins/plugin_asdk_app_6ae1c947a1d88191a9da39819af029d1)
-- **Claude, Cursor, VS Code and other MCP clients:** remote MCP server `https://huntayazerturk.com/mcp` — [setup guide](https://huntayazerturk.com/assistant?utm_source=github&utm_medium=profile)
+I built my own AI app on the Model Context Protocol (MCP). It is live in the ChatGPT and Claude directories: ask about services and prices, see open times and book a call.
 
-## Stack
+- [Open in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ae1c947a1d88191a9da39819af029d1)
+- [Open in Claude](https://claude.ai/plugins/id/plugin_01BtEpaP1kWQa7bKqEaPoLyr)
+- Other MCP clients: `https://huntayazerturk.com/mcp` ([setup guide](https://huntayazerturk.com/assistant?utm_source=github&utm_medium=profile))
 
-.NET · C# · Python · LangChain / LangGraph · Kubernetes · Docker · GCP · AWS · Azure · RabbitMQ · MQTT · PostgreSQL · React / Next.js
+## Background
+
+14+ years in software · OSCP and CEH certified information security specialist
+
+.NET · C# · Python · LangChain / LangGraph · Kubernetes · Docker · Google Cloud · RabbitMQ · MQTT · PostgreSQL · React / Next.js
